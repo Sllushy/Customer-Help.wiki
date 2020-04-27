@@ -1,4 +1,4 @@
-Welcome to the **Night Runners** customer help!
+Welcome to the **Night Runners** customer support!
 
 Night Runners is a totally free application. You will never be asked to
 to spend money, or watch any ads as you play.
@@ -6,7 +6,8 @@ to spend money, or watch any ads as you play.
 The goal of the game is simple : Go as far as possible.
 
 
-Three movement options are available to you:
+
+Movement options:
 
 Swipe up: Jump or Double Jump
 Swipe Right: Attack
@@ -28,6 +29,7 @@ Time slowdown: The game's speed slows down for 15 seconds.
 
 
 Shop:
+
 The coins you earn can be spent in the game's shop, available through the title screen.
 The shop gives you access to three different card boosters:
 - Common
@@ -40,6 +42,7 @@ VIA REAL MONEY.
 
 
 Characters:
+
 unlocking characters through the shop will allow you to play as them. The characters menu 
 is reachable through the main menu.
 

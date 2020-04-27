@@ -1,4 +1,4 @@
-Welcome to the Customer-Help wiki!
+Welcome to the **Night Runners** customer help!
 
 Night Runners is a totally free application. You will never be asked to
 to spend money, or watch any ads as you play.
